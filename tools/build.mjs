@@ -124,7 +124,7 @@ const docCard = (d) => `<li class="doc reveal" data-group="${esc(d.group)}">
         <p class="doc-role">${esc(d.role)}</p>
         ${d.branches ? `<p class="doc-where">${d.branches.join(" · ")}</p>` : ""}
         ${d.bio ? `<details class="doc-bio"><summary>About ${esc(d.name.split(" ").slice(-1)[0])}</summary><p>${esc(d.bio)}</p></details>` : ""}
-        <a class="doc-book" href="book.html?service=${encodeURIComponent(d.service)}${d.formName ? `&doctor=${encodeURIComponent(d.formName)}` : ""}">Book a visit ${ICON.arrow}</a>
+        <a class="doc-book" href="book.html?service=${encodeURIComponent(d.service)}&doctor=${encodeURIComponent(d.formName || d.name)}">Book a visit ${ICON.arrow}</a>
       </li>`;
 
 const branchCard = (b, i) => `<li class="branch reveal" id="${b.id}">
@@ -610,7 +610,7 @@ page("book.html", {
       <div class="field"><label for="f-phone">Phone number <span aria-hidden="true">*</span></label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="10-digit mobile number" pattern="[0-9 +()-]{10,15}"><p class="err" id="e-phone"></p></div>
       <div class="field"><label for="f-branch">Branch <span aria-hidden="true">*</span></label><select id="f-branch" name="branch" required><option value="">Select a branch</option>${branches.map((b) => `<option value="${b.id}">${b.id === "samayanallur" ? "Oormetchikulam / Samayanallur" : b.id === "vilangudi" ? "New Vilangudi" : "HMS Colony, Theni Main Road, Viratipatthu"}</option>`).join("")}</select><p class="err" id="e-branch"></p></div>
       <div class="field"><label for="f-service">Service <span aria-hidden="true">*</span></label><select id="f-service" name="service" required><option value="">Select a service</option>${services.map((s) => `<option>${esc(s)}</option>`).join("")}</select><p class="err" id="e-service"></p></div>
-      <div class="field"><label for="f-doctor">Doctor <span class="opt">(optional)</span></label><select id="f-doctor" name="doctor"><option value="">Any available doctor</option>${doctors.filter((d) => d.formName).map((d) => `<option value="${esc(d.formName)}">${esc(d.name)} · ${esc(d.role)}</option>`).join("")}</select></div>
+      <div class="field"><label for="f-doctor">Doctor <span class="opt">(optional)</span></label><select id="f-doctor" name="doctor"><option value="">Any available doctor</option>${doctors.map((d) => `<option value="${esc(d.formName || d.name)}" data-service="${esc(d.service)}">${esc(d.name)} · ${esc(d.role)}</option>`).join("")}</select></div>
       <div class="field"><label for="f-date">Preferred date <span class="opt">(optional)</span></label><input id="f-date" name="date" type="date"></div>
       <div class="field"><label for="f-email">Email <span class="opt">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@email.com"></div>
       <div class="field full"><label for="f-notes">Anything we should know? <span class="opt">(optional)</span></label><textarea id="f-notes" name="notes" rows="4" placeholder="Symptoms, referral, preferred time"></textarea></div>

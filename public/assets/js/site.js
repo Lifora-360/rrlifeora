@@ -88,6 +88,18 @@
     if (q.get("service")) form.service.value = q.get("service");
     if (q.get("doctor")) form.doctor.value = q.get("doctor");
     if (q.get("branch")) form.branch.value = q.get("branch");
+    // only show doctors for the chosen service; "Any available doctor" always stays
+    const anyOpt = form.doctor.options[0];
+    const docOpts = [...form.doctor.options].slice(1);
+    const filterDoctors = () => {
+      const svc = form.service.value, keep = form.doctor.value;
+      const list = docOpts.filter((o) => !svc || o.dataset.service === svc);
+      form.doctor.replaceChildren(anyOpt, ...list);
+      form.doctor.value = list.some((o) => o.value === keep) ? keep : "";
+      anyOpt.textContent = svc && !list.length ? "Any available doctor (we'll match you)" : "Any available doctor";
+    };
+    form.service.addEventListener("change", filterDoctors);
+    filterDoctors();
     const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
     form.date.min = today.toISOString().slice(0, 10);
     const rules = {
@@ -137,7 +149,7 @@
       btn.disabled = true; ok.textContent = "Sending your request…";
       fetch(endpoint, { method: "POST", mode: "no-cors", body: data })
         .then(() => {
-          form.reset();
+          form.reset(); filterDoctors();
           ok.innerHTML = "";
           ok.append("Thank you. Your request has reached our reception team, and they will call you to confirm. ");
           const a = document.createElement("a");
