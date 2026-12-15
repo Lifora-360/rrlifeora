@@ -14,7 +14,7 @@ node tools/build.mjs
 ```
 
 ## Hosting
-- **Preview:** GitHub Pages, deployed from `public/` on every push to `main` (`.github/workflows/pages.yml`).
+- **Preview:** Vercel, deployed from `public/` on every push to `main` (`vercel.json`). GitHub Pages also works via `.github/workflows/pages.yml` once Pages is set to "GitHub Actions" in repo settings.
 - **Live:** Cloudflare Workers static assets (`wrangler.jsonc`). Connect this repo in Cloudflare › Workers & Pages › Create › Import a repository, with build command empty and deploy command `npx wrangler deploy`. Then add the custom domain rrlifeorahospitals.com.
 
 `public/_redirects` sends old WordPress links (`/rrs/...`) to the new pages on Cloudflare.
