@@ -366,3 +366,18 @@ strong { font-weight: 500; color: var(--plum); }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .book .btn[disabled] { opacity: .6; pointer-events: none; }
 .dock-word { font-family: var(--display); font-size: 1.28rem; font-weight: 600; letter-spacing: 0.01em; line-height: 1; }
+
+/* phones: let sections take the height of their content instead of a full screen each */
+@media (max-width: 760px) {
+  .screen { min-height: 0; padding-block: clamp(3.5rem, 9vw, 4.5rem); }
+  .page-open, .page-open.short { min-height: 0; padding-block: 7.5rem 2.5rem; }
+  .steps li, .steps.four li, .steps.five-up li { grid-template-columns: 3rem minmax(0, 1fr); gap: 0.3rem 1rem; }
+  .steps li p { grid-column: 2; }
+  .journey.static .journey-sticky { padding-block: 3.5rem; }
+  .journey.static .journey-steps { gap: 1.6rem; }
+  .journey.static .journey-steps b { font-size: 3.2rem; }
+  .journey.static .journey-steps h3 { font-size: 1.6rem; }
+  .journey.static .journey-steps p { font-size: 1rem; }
+  .next { padding-block: 3.5rem; }
+  .dock-word { white-space: nowrap; }
+}

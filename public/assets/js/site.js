@@ -45,7 +45,7 @@
   const journey = $(".journey");
   if (journey) {
     const steps = $$(".journey-steps li", journey), bar = $(".journey-bar i", journey);
-    if (reduce || innerHeight < 520) journey.classList.add("static");
+    if (reduce || innerHeight < 520 || innerWidth < 761) journey.classList.add("static");
     else {
       const track = $(".journey-track", journey);
       let cur = -1;
