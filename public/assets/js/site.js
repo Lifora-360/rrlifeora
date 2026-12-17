@@ -72,14 +72,8 @@
     });
   });
 
-  /* ---- gallery lightbox ---- */
-  const lb = $(".lightbox");
-  if (lb && lb.showModal) {
-    const img = $("img", lb);
-    $$("[data-lightbox]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); img.src = a.href; img.alt = $("img", a).alt; lb.showModal(); }));
-    $(".lb-close", lb).addEventListener("click", () => lb.close());
-    lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
-  }
+  /* ---- photo lightbox (gallery, branch pages) ---- */
+  if ($("a[data-lightbox]")) import("./lightbox.js").then((m) => m.initLightbox()).catch(() => {});
 
   /* ---- booking: validate, then save to the Google Sheet (or WhatsApp if no endpoint) ---- */
   const form = $("form.book");

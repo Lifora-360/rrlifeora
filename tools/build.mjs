@@ -515,11 +515,10 @@ page("gallery.html", {
       <button type="button" class="chip" aria-pressed="false" data-filter="hms">HMS Colony speciality clinic</button>
     </div>
     <ul class="masonry" data-filterable>
-      ${gallery.map((g) => `<li data-group="${g.g}" class="reveal"><a href="assets/img/gallery/${g.src}.webp" data-lightbox><img src="assets/img/gallery/${g.src}.webp" alt="${esc(g.alt)}" width="${g.w}" height="${g.h}" loading="lazy"></a></li>`).join("\n      ")}
+      ${gallery.map((g) => `<li data-group="${g.g}" class="reveal"><a href="assets/img/gallery/${g.src}.webp" data-lightbox="gallery" data-w="${g.w}" data-h="${g.h}"><img src="assets/img/gallery/${g.src}.webp" alt="${esc(g.alt)}" width="${g.w}" height="${g.h}" loading="lazy"></a></li>`).join("\n      ")}
     </ul>
   </div>
 </section>
-<dialog class="lightbox" aria-label="Photograph"><img alt=""><button type="button" class="lb-close" aria-label="Close">×</button></dialog>
 `, [["facilities.html", "Facilities", "What each room is for"], ["vilangudi.html", "New Vilangudi clinic", "Hours and directions"], ["hms-colony.html", "HMS Colony clinic", "Hours and directions"]]);
 
 /* ---------------- CONTACT ---------------- */
@@ -583,7 +582,7 @@ branches.forEach((b, i) => {
 </section>
 ${pics.length ? `<section class="screen" aria-label="Photographs of ${esc(b.place)}">
   <div class="wrap">
-    <ul class="trio-photos">${pics.map((g) => `<li class="reveal"><img src="assets/img/gallery/${g.src}.webp" alt="${esc(g.alt)}" width="${g.w}" height="${g.h}" loading="lazy"></li>`).join("")}</ul>
+    <ul class="trio-photos">${pics.map((g) => `<li class="reveal"><a href="assets/img/gallery/${g.src}.webp" data-lightbox="branch" data-w="${g.w}" data-h="${g.h}"><img src="assets/img/gallery/${g.src}.webp" alt="${esc(g.alt)}" width="${g.w}" height="${g.h}" loading="lazy"></a></li>`).join("")}</ul>
     <p class="reveal more"><a class="link" href="gallery.html">See all photographs ${ICON.arrow}</a></p>
   </div>
 </section>` : ""}
