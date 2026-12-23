@@ -1,64 +1,58 @@
 # RR Lifeora Multispeciality Hospital
 
-> Multispeciality hospital in Madurai, Tamil Nadu, established 2023. Main hospital open 24×7 at Samayanallur, plus two clinics.
+> Multispeciality hospital in Madurai, Tamil Nadu, established 2023. Main hospital open 24 hours at Samayanallur, plus two clinics.
 
 ## Locations
 - RR Lifeora Multispeciality Hospital (Main hospital), 286/1, Gandhi Ground Street, Oormetchikulam, Samayanallur, Madurai 625402. Open 24 hours, every day. Phone 81484 28978.
 - RR Lifeora Clinic (Clinic), 5, Kamatchi Nagar, Nehruji Street, New Vilangudi, Madurai 625018. 9 AM to 9 PM. Phone 77088 80338.
-- RR Lifeora Speciality Clinic (Speciality clinic), 10/117, HMS Colony, Theni Main Road, Viratipatthu, Madurai 626016. 9 AM to 9 PM. Phone 86678 54267.
+- RR Lifeora Speciality Clinic (Speciality clinic), 10/117, HMS Colony, Theni Main Road, Viratipatthu, Madurai 625016. 9 AM to 9 PM. Phone 86678 54267.
 
 ## Departments
-- General Medicine & Diabetology: Common and long-term conditions, with special attention to diabetes, blood pressure and lifelong health.
-- Orthopaedics: Bones, joints, muscles and movement, from injuries and fractures to joint surgery.
-- General & Laparoscopic Surgery: Assessment and surgery for common surgical conditions, with careful preparation before and follow-up after.
-- Obstetrics & Gynaecology: Women's health through every stage: pregnancy, reproductive health, gynaecological conditions and prevention.
-- Paediatrics: Care for babies and children, from common childhood illnesses and infections to growing up healthy.
-- Cardiology: Assessment and follow-up for heart concerns and the risk factors that lead to them.
-- Neurology: Evaluation of conditions of the brain, nerves and nervous system.
-- Nephrology: Kidney care and follow-up, including kidney problems that come with diabetes and high blood pressure.
-- Gastroenterology: Diagnosis and treatment for the stomach, intestines and liver.
-- Emergency & Critical Care: Round-the-clock urgent care: first assessment, stabilisation, monitoring and intensive care.
-- Laboratory Medicine: Tests that guide diagnosis and treatment, health screening and ongoing monitoring.
+- [General Medicine & Diabetology](https://rrlifeorahospitals.com/departments/general-medicine): Fever, infections and lasting tiredness, Diabetes: first diagnosis, high or low sugar, yearly checks, High blood pressure, Thyroid problems, Several long-term conditions that need one doctor watching all of them
+- [Orthopaedics](https://rrlifeorahospitals.com/departments/orthopaedics): Fractures, sprains and sports injuries, Knee, hip and shoulder pain, Back and neck pain, Arthritis and stiff joints, Physiotherapy and getting your movement back
+- [General & Laparoscopic Surgery](https://rrlifeorahospitals.com/departments/surgery): Hernia, gallstones and appendix problems, Lumps and swellings, Piles, fissure and fistula, Wounds that are slow to heal, A second opinion on an operation you have been advised
+- [Obstetrics & Gynaecology](https://rrlifeorahospitals.com/departments/obstetrics): Pregnancy check-ups, Irregular, painful or heavy periods, PMOS (earlier called PCOS), Planning a pregnancy, Menopause
+- [Paediatrics](https://rrlifeorahospitals.com/departments/paediatrics): Fever, cough and cold, Loose motions and vomiting, Feeding and weight gain, Growth and development checks, Skin rashes and repeated infections
+- [Cardiology](https://rrlifeorahospitals.com/departments/cardiology): Chest discomfort when you walk or climb, Breathlessness or swollen feet, A racing or uneven heartbeat, High blood pressure and cholesterol, Follow-up after a heart attack, stent or bypass
+- [Neurology](https://rrlifeorahospitals.com/departments/neurology): Headaches that keep coming back, Vertigo and giddiness, Fits (seizures), Numbness, tingling or burning feet, Back or neck pain that travels down an arm or leg
+- [Nephrology](https://rrlifeorahospitals.com/departments/nephrology): High creatinine or protein in the urine, Kidney disease with diabetes or high blood pressure, Swelling of the face or feet, Advice about dialysis, Preparing for a kidney transplant
+- [Gastroenterology](https://rrlifeorahospitals.com/departments/gastro): Acidity, heartburn and bloating, Stomach pain that keeps returning, Constipation or loose motions, Fatty liver and jaundice, Trouble swallowing
+- [Emergency & Critical Care](https://rrlifeorahospitals.com/departments/emergency): Chest pain and breathlessness, Accidents, falls and injuries, Stroke and fits, High fever, severe pain or heavy bleeding
+- [Laboratory Medicine](https://rrlifeorahospitals.com/departments/laboratory): Blood sugar, thyroid, kidney and liver tests, Health check-ups, Tests before an operation, Monitoring for long-term illness
 
 ## Doctors
-- Prof. Dr. Palanikumar, MBBS, MD: Professor of Medicine
-- Dr. Divya, MBBS, MBA: Women's Health Consultant
-- Dr. Hariharan, MBBS, MS: Orthopaedic Surgeon
-- Dr. Krishnarajan, MBBS, MD: Consultant Physician
-- Dr. Hari Krishnan, MBBS, MD: Consultant Physician
-- Dr. Shanmuganathan, MBBS, MD, DM: Nephrologist
-- Dr. Sethukannan, MBBS, MH: Laparoscopic Surgeon
-- Dr. Gowtham Pandian, MBBS, MS: General Surgeon
-- Dr. Joseph Arul Prasath, MBBS, MD, FIPM, FICC: Anaesthesiology & Critical Care
-- Dr. Murugan, MBBS, MS: ENT Surgeon
-- Dr. Sonia, MBBS, MS (OG): Obstetrics & Gynaecology Consultant
-- Dr. Chandraprakash, MBBS, MS: General Surgeon
-- Dr. Gurukrishna, MBBS, DNB: Orthopaedic Surgeon
-- Dr. Karthik Sandar, MBBS, DCH: Paediatrician
-- Dr. Sivaraman, MBBS, MS, MCh: Orthopaedic Surgeon
-- Dr. Navaneethan, BPT, MPT: Physiotherapist
-- Dr. Avinash, MBBS, MD: Anaesthesiologist & Intensivist
-- Dr. Jagadeesh Kumar, MBBS, MS: General & Laparoscopic Surgeon
-- Dr. Renganathan, MBBS, MS: General Consultant
-- Dr. Ilamaaran, MBBS, MD, DM: Interventional Cardiologist
-- Dr. Loganathan, MBBS, MD, DM: Medical Oncologist
-- Dr. Karthik Kumar, MBBS, MD: Emergency Medicine
-- Dr. Jayaprakash, MBBS, MS, MCh: Neurosurgeon
-- Dr. Thavamani, MBBS, MD: Consultant Physician
-- Dr. Narmadha, MBBS: Chief Medical Officer
-- Dr. Navaneeth, MBBS, MD: Preventive & Longevity Consultant
+- [Prof. Dr. Palanikumar](https://rrlifeorahospitals.com/doctors/palanikumar), MBBS, MD: Professor of Medicine
+- [Dr. Divya](https://rrlifeorahospitals.com/doctors/divya), MBBS, MBA: Women's Health Consultant
+- [Dr. Hariharan](https://rrlifeorahospitals.com/doctors/hariharan), MBBS, MS: Orthopaedic Surgeon
+- [Dr. Krishnarajan](https://rrlifeorahospitals.com/doctors/krishnarajan), MBBS, MD: Consultant Physician
+- [Dr. Hari Krishnan](https://rrlifeorahospitals.com/doctors/hari-krishnan), MBBS, MD: Consultant Physician
+- [Dr. Shanmuganathan](https://rrlifeorahospitals.com/doctors/shanmuganathan), MBBS, MD, DM: Nephrologist
+- [Dr. Sethukannan](https://rrlifeorahospitals.com/doctors/sethukannan), MBBS, MH: Laparoscopic Surgeon
+- [Dr. Gowtham Pandian](https://rrlifeorahospitals.com/doctors/gowtham-pandian), MBBS, MS: General Surgeon
+- [Dr. Joseph Arul Prasath](https://rrlifeorahospitals.com/doctors/joseph-arul-prasath), MBBS, MD, FIPM, FICC: Anaesthesiology & Critical Care
+- [Dr. Murugan](https://rrlifeorahospitals.com/doctors/murugan), MBBS, MS: ENT Surgeon
+- [Dr. Sonia](https://rrlifeorahospitals.com/doctors/sonia), MBBS, MS (OG): Obstetrics & Gynaecology Consultant
+- [Dr. Chandraprakash](https://rrlifeorahospitals.com/doctors/chandraprakash), MBBS, MS: General Surgeon
+- [Dr. Gurukrishna](https://rrlifeorahospitals.com/doctors/gurukrishna), MBBS, DNB: Orthopaedic Surgeon
+- [Dr. Karthik Sandar](https://rrlifeorahospitals.com/doctors/karthik-sandar), MBBS, DCH: Paediatrician
+- [Dr. Sivaraman](https://rrlifeorahospitals.com/doctors/sivaraman), MBBS, MS, MCh: Orthopaedic Surgeon
+- [Dr. Navaneethan](https://rrlifeorahospitals.com/doctors/navaneethan), BPT, MPT: Physiotherapist
+- [Dr. Avinash](https://rrlifeorahospitals.com/doctors/avinash), MBBS, MD: Anaesthesiologist & Intensivist
+- [Dr. Jagadeesh Kumar](https://rrlifeorahospitals.com/doctors/jagadeesh-kumar), MBBS, MS: General & Laparoscopic Surgeon
+- [Dr. Renganathan](https://rrlifeorahospitals.com/doctors/renganathan), MBBS, MS: General Consultant
+- [Dr. Ilamaaran](https://rrlifeorahospitals.com/doctors/ilamaaran), MBBS, MD, DM: Interventional Cardiologist
+- [Dr. Loganathan](https://rrlifeorahospitals.com/doctors/loganathan), MBBS, MD, DM: Medical Oncologist
+- [Dr. Karthik Kumar](https://rrlifeorahospitals.com/doctors/karthik-kumar), MBBS, MD: Emergency Medicine
+- [Dr. Jayaprakash](https://rrlifeorahospitals.com/doctors/jayaprakash), MBBS, MS, MCh: Neurosurgeon
+- [Dr. Thavamani](https://rrlifeorahospitals.com/doctors/thavamani), MBBS, MD: Consultant Physician
+- [Dr. Narmadha](https://rrlifeorahospitals.com/doctors/narmadha), MBBS: Chief Medical Officer
+- [Dr. Navaneeth](https://rrlifeorahospitals.com/doctors/navaneeth), MBBS, MD: Preventive & Longevity Consultant
 
-## Pages
-- https://rrlifeorahospitals.com/
-- https://rrlifeorahospitals.com/about
+## More
 - https://rrlifeorahospitals.com/services
-- https://rrlifeorahospitals.com/departments
-- https://rrlifeorahospitals.com/doctors
 - https://rrlifeorahospitals.com/facilities
 - https://rrlifeorahospitals.com/gallery
+- https://rrlifeorahospitals.com/about
 - https://rrlifeorahospitals.com/contact
 - https://rrlifeorahospitals.com/book
-- https://rrlifeorahospitals.com/samayanallur
-- https://rrlifeorahospitals.com/vilangudi
-- https://rrlifeorahospitals.com/hms-colony
-- https://rrlifeorahospitals.com/privacy
+- https://rrlifeorahospitals.com/ta
