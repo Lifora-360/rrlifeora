@@ -158,7 +158,6 @@ export const gallery = [
   { src: "vilangudi-waiting", alt: "Waiting area with the doctors' board, New Vilangudi clinic", g: "vilangudi", w: 844, h: 1500 },
   { src: "vilangudi-registration", alt: "Registration desk, New Vilangudi clinic", g: "vilangudi", w: 844, h: 1500 },
   { src: "vilangudi-consulting", alt: "Consulting room, New Vilangudi clinic", g: "vilangudi", w: 844, h: 1500 },
-  { src: "vilangudi-pharmacy", alt: "Pharmacy counter, New Vilangudi clinic", g: "vilangudi", w: 844, h: 1500 },
   { src: "vilangudi-dressing", alt: "Dressing and examination room, New Vilangudi clinic", g: "vilangudi", w: 844, h: 1500 },
   { src: "vilangudi-beds", alt: "Observation bed with IV stand, New Vilangudi clinic", g: "vilangudi", w: 1500, h: 844 },
   { src: "vilangudi-ward", alt: "Observation room with two beds, New Vilangudi clinic", g: "vilangudi", w: 1500, h: 844 },
