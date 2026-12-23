@@ -192,6 +192,13 @@ ${depts.map((d) => `<section class="organ" id="${d.id}" data-sky="night">${stage
 ${bookEnd("Not sure which one?", "Tell us what's wrong in your own words. We'll find the right doctor.")}`,
 });
 
+const pic = (g, set, extra = 'loading="lazy"') => `<a href="${a(`img/gallery/${g.src}.webp`)}" data-lightbox="${set}" data-w="${g.w}" data-h="${g.h}"><img src="${a(`img/gallery/${g.src}.webp`)}" alt="${esc(g.alt)}" width="${g.w}" height="${g.h}" ${extra}></a>`;
+const shots = (list, set) => `<ul class="shots">${list.map((g) => `<li class="${g.w > g.h ? "wide" : ""}">${pic(g, set)}</li>`).join("")}</ul>`;
+const shot = (src) => gallery.find((g) => g.src === src);
+// real photos of the main hospital, on the departments and rooms they show
+const deptShots = { emergency: ["samayanallur-emergency", "samayanallur-icu", "samayanallur-monitor"], surgery: ["samayanallur-theatre", "samayanallur-theatre-door"], laboratory: ["samayanallur-analyser", "samayanallur-urine"] };
+const roomShot = { "Emergency department": "samayanallur-emergency", ICU: "samayanallur-icu", "Operation theatre": "samayanallur-theatre", Laboratory: "samayanallur-analyser" };
+
 depts.forEach((d, i) => {
   const docs = d.doctors.map((id) => DOC[id]), path = `departments/${d.id}`, q = `?service=${encodeURIComponent(d.service)}`, isER = d.id === "emergency";
   const sib = [depts[(i + 1) % depts.length], depts[(i + 2) % depts.length]];
@@ -206,6 +213,7 @@ ${moment(d)}
   ${d.now.length ? `<aside class="alarm"><h2>${isER ? "Call this second" : "Don't wait for an appointment"}</h2><ul>${d.now.map((s) => `<li>${s}</li>`).join("")}</ul><p>Our emergency team at Samayanallur is there day and night.</p><p>${callBtn()}</p></aside>` : ""}
 </section>
 <section class="wrap first" data-sky="day"><h2>${isER ? "When you arrive" : "Your first visit"}</h2><p>${d.first}</p></section>
+${deptShots[d.id] ? `<section class="wrap" data-sky="day"><h2>Inside our Samayanallur hospital</h2>${shots(deptShots[d.id].map(shot), "dept")}</section>` : ""}
 <section class="wrap" data-sky="day"><h2>${docs.length > 1 ? "Your doctors" : docs.length ? "Your doctor" : "Who will see you"}</h2>${docs.length ? `<ul class="faces">${docs.map((x) => face(x)).join("")}</ul>` : `<p class="note">${d.id === "laboratory" ? "Your doctor orders the test and goes through the result with you. Call to ask about timings and fasting." : "Call reception and we'll tell you which doctor is seeing patients for this today."} <a class="txt" href="tel:${main.phone}">${main.phoneShow}</a></p>`}</section>
 <section class="wrap faq" data-sky="day"><h2>People often ask</h2>${d.faq.map(([x, y]) => `<details><summary>${x}</summary><p>${y}</p></details>`).join("")}<p class="fine">General information, not a diagnosis. Your own doctor's advice always comes first.</p></section>`,
     next: [...sib.map((s) => [`departments/${s.id}`, s.name]), ["departments", "All departments"]],
@@ -283,23 +291,22 @@ page("facilities", {
   desc: "Inside RR Lifeora Hospital, Samayanallur: 24-hour emergency, ICU, operation theatre, inpatient ward, day care, laboratory, scans and pharmacy.",
   ld: [branchLd(main), crumbsLd([["Facilities", "facilities"]])],
   body: () => `${hero({ h1: ["Everything", "within reach."], lead: "From a quick consultation to intensive care, the main hospital at Samayanallur has it under one roof.", form: "bed" })}
-<section class="wrap rooms" data-sky="day"><h2>In the hospital</h2><ul>${["Emergency department", "ICU", "Operation theatre", "Inpatient ward", "Day care", "Outpatient department", "Laboratory", "Scans and imaging"].map((n) => { const f = facilities.find((x) => x.name === n); return `<li><h3>${f.name}</h3><p>${f.text}</p>${n === "Emergency department" ? `<p class="open" data-open="samayanallur">Open 24 hours, every day</p>` : ""}</li>`; }).join("")}</ul></section>
+<section class="wrap rooms" data-sky="day"><h2>In the hospital</h2><ul>${["Emergency department", "ICU", "Operation theatre", "Inpatient ward", "Day care", "Outpatient department", "Laboratory", "Scans and imaging"].map((n) => { const f = facilities.find((x) => x.name === n); return `<li>${roomShot[n] ? pic(shot(roomShot[n]), "rooms") : ""}<h3>${f.name}</h3><p>${f.text}</p>${n === "Emergency department" ? `<p class="open" data-open="samayanallur">Open 24 hours, every day</p>` : ""}</li>`; }).join("")}</ul></section>
 <section class="wrap duo" data-sky="day"><div><h2>People who make it easier</h2><p class="lead">You will meet some of them. The rest keep the rooms clean and the equipment ready.</p></div><ul class="big"><li><b>Reception</b> registers you and shows you where to go</li><li><b>Nursing</b> stays with you through your whole stay</li><li><b>Pharmacy</b> gives your medicines and explains how to take them</li><li><b>Medical records</b> keeps your file complete and ready</li><li><b>Billing</b> answers questions about payments and invoices</li><li><b>Ambulance</b> helps with emergencies and transfers</li></ul></section>
 ${bookEnd("Want to check something first?", "Ask us about a room, a test or a facility before you travel.")}`,
   next: [["gallery", "Look inside"], ["departments", "Departments"], ["samayanallur", "Samayanallur hospital"]],
 });
 
 /* ================ GALLERY ================ */
-const pic = (g, set, extra = 'loading="lazy"') => `<a href="${a(`img/gallery/${g.src}.webp`)}" data-lightbox="${set}" data-w="${g.w}" data-h="${g.h}"><img src="${a(`img/gallery/${g.src}.webp`)}" alt="${esc(g.alt)}" width="${g.w}" height="${g.h}" ${extra}></a>`;
 page("gallery", {
-  title: "Look Inside Our Clinics | RR Lifeora, Madurai", sky: "day", share: "pin",
-  desc: "Walk through the RR Lifeora clinics in New Vilangudi and HMS Colony, Madurai: waiting areas, consulting rooms, day care and pharmacy.",
+  title: "Look Inside Our Hospital and Clinics | RR Lifeora", sky: "day", share: "pin",
+  desc: "Walk through RR Lifeora in Madurai: the emergency room, ICU and operation theatre at Samayanallur, and our clinics in New Vilangudi and HMS Colony.",
   ld: [crumbsLd([["Look inside", "gallery"]]), { "@type": "ImageGallery", url: `${site.domain}/gallery`, image: gallery.map((g) => ({ "@type": "ImageObject", contentUrl: `${site.domain}/assets/img/gallery/${g.src}.webp`, caption: g.alt })) }],
   body: () => `<section class="walk" data-sky="day" style="--n:${gallery.length}"><div class="walk-pin">
   <h1>${lines(["Come in,", "look around."])}</h1>
-  <ul class="hall">${gallery.map((g, i) => `<li style="--i:${i}" class="${g.w > g.h ? "wide" : ""}">${pic(g, "gallery", i < 4 ? "" : 'loading="lazy"')}<span>${esc(g.alt.replace(/, (New Vilangudi|HMS Colony).*$/, ""))}<br>${g.g === "hms" ? "HMS Colony" : "New Vilangudi"}</span></li>`).join("\n  ")}</ul>
+  <ul class="hall">${gallery.map((g, i) => `<li style="--i:${i}" class="${g.w > g.h ? "wide" : ""}">${pic(g, "gallery", i < 4 ? "" : 'loading="lazy"')}<span>${esc(g.alt.replace(/, (Samayanallur|New Vilangudi|HMS Colony).*$/, ""))}<br>${branches.find((b) => b.gallery === g.g).place}</span></li>`).join("\n  ")}</ul>
 </div></section>`,
-  next: [["vilangudi", "New Vilangudi clinic"], ["hms-colony", "HMS Colony clinic"], ["facilities", "Hospital facilities"]],
+  next: [["samayanallur", "Samayanallur hospital"], ["vilangudi", "New Vilangudi clinic"], ["hms-colony", "HMS Colony clinic"]],
 });
 
 /* ================ CONTACT ================ */
@@ -322,7 +329,7 @@ branches.forEach((b) => {
 <section class="wrap duo" data-sky="day"><div><h2>Finding us</h2><p class="lead">${b.name}<br>${addr(b)}${b.landmark ? `<br>${b.landmark}` : ""}</p><p class="open" data-open="${b.id}">${b.hours}</p><p class="acts"><a class="btn" href="${b.map}" target="_blank" rel="noopener">Get directions</a>${bookBtn(q)}</p></div>
 <div class="map" data-map="${esc(b.embed)}" data-title="Map of ${esc(b.name)}"><button type="button" class="btn line">Show the map</button></div></section>
 <section class="wrap" data-sky="day"><h2>What's here</h2><ul class="big two">${b.lines.map((l) => `<li>${l}</li>`).join("")}</ul></section>
-${pics.length ? `<section class="wrap" data-sky="day"><h2>Inside</h2><ul class="shots">${pics.map((g) => `<li class="${g.w > g.h ? "wide" : ""}">${pic(g, "branch")}</li>`).join("")}</ul></section>` : ""}`,
+${pics.length ? `<section class="wrap" data-sky="day"><h2>Inside</h2>${shots(pics, "branch")}</section>` : ""}`,
     next: [...others.map((o) => [o.slug, o.place]), ["doctors", "Doctors"]],
   });
 });

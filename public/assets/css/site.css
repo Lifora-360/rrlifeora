@@ -177,13 +177,15 @@ details { border-bottom: 1.5px solid color-mix(in srgb, var(--ink) 16%, transpar
 .rooms ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3rem 2.4rem; } .rooms li { display: grid; gap: .5rem; align-content: start; } .rooms li p:not(.open) { color: var(--soft); } .rooms li:first-child, .rooms li:nth-child(2) { grid-column: span 2; } .rooms li:nth-child(-n+2) h3 { font-size: clamp(2rem, 1.2rem + 2.6vw, 3.8rem); font-stretch: 78%; line-height: 1; }
 @media (max-width: 900px) { .rooms ul { grid-template-columns: 1fr 1fr; } } @media (max-width: 480px) { .rooms ul { grid-template-columns: 1fr; gap: 1.8rem; } .rooms li:nth-child(n) { grid-column: auto; } }
 
-/* the walk through the clinics */
-.walk { height: calc(var(--n) * 62svh + 100svh); } .walk-pin { position: sticky; top: 0; height: 100svh; overflow: hidden; perspective: 900px; }
+.rooms li > a { display: block; border-radius: 16px; overflow: hidden; margin-bottom: .7rem; } .rooms li > a img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; } .rooms li:nth-child(2) > a img { object-position: 50% 0; }
+
+/* the walk through the hospital and clinics */
+.walk { height: calc(var(--n) * 46svh + 100svh); } .walk-pin { position: sticky; top: 0; height: 100svh; overflow: hidden; perspective: 900px; }
 .walk h1 { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; z-index: 0; }
 .hall { position: absolute; inset: 0; transform-style: preserve-3d; } .hall li { position: absolute; top: 50%; left: 50%; width: min(38vw, 42svh); translate: -50% -50%; will-change: transform, opacity; } .hall li.wide { width: min(58vw, 78svh); }
 .hall a { display: block; border-radius: 14px; overflow: hidden; } .hall img { width: 100%; } .hall span { display: block; margin-top: .8rem; line-height: 1.25; font-weight: 560; }
 .walk.flat { height: auto; } .flat .walk-pin { position: static; height: auto; perspective: none; padding: 110px var(--gut) 2rem; overflow: visible; } .flat h1 { position: static; display: block; text-align: left; margin-bottom: 2.4rem; } .flat .hall { position: static; columns: 3 260px; column-gap: 1.2rem; } .flat .hall li { position: static; width: auto; translate: none; break-inside: avoid; padding-bottom: 1.8rem; }
-.shots { display: flex; gap: 1rem; overflow-x: auto; margin-inline: calc(var(--gut) * -1); padding: 0 var(--gut) 1rem; scroll-snap-type: x proximity; } .shots li { flex: none; scroll-snap-align: center; } .shots a { display: block; } .shots img { height: min(64svh, 540px); width: auto; max-width: none; border-radius: 16px; }
+.shots { display: flex; gap: 1rem; overflow-x: auto; margin-inline: calc(var(--gut) * -1); padding: 0 var(--gut) 1rem; scroll-snap-type: x proximity; } .shots li { flex: none; scroll-snap-align: center; } .shots a { display: block; } .shots img { height: min(64svh, 540px); width: auto; max-width: none; border-radius: 16px; } @media (max-width: 760px) { .shots img { height: 340px; max-width: 84vw; object-fit: cover; } }
 .map { min-height: 420px; border-radius: 22px; overflow: hidden; background: color-mix(in srgb, var(--ink) 8%, transparent); display: grid; place-items: center; } .map iframe { width: 100%; height: 100%; min-height: 420px; border: 0; }
 
 /* booking */
