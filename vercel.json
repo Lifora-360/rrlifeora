@@ -4,5 +4,5 @@
   "buildCommand": "",
   "installCommand": "",
   "outputDirectory": "public",
-  "cleanUrls": false
+  "cleanUrls": true
 }

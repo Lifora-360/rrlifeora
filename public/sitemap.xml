@@ -1,16 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rrlifeorahospitals.com/</loc></url>
-  <url><loc>https://rrlifeorahospitals.com/about</loc></url>
-  <url><loc>https://rrlifeorahospitals.com/services</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://rrlifeorahospitals.com/</loc><xhtml:link rel="alternate" hreflang="en-IN" href="https://rrlifeorahospitals.com/"/><xhtml:link rel="alternate" hreflang="ta-IN" href="https://rrlifeorahospitals.com/ta"/></url>
   <url><loc>https://rrlifeorahospitals.com/departments</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/general-medicine</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/orthopaedics</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/surgery</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/obstetrics</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/paediatrics</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/cardiology</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/neurology</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/nephrology</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/gastro</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/emergency</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/departments/laboratory</loc></url>
   <url><loc>https://rrlifeorahospitals.com/doctors</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/palanikumar</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/divya</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/hariharan</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/krishnarajan</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/hari-krishnan</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/shanmuganathan</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/sethukannan</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/gowtham-pandian</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/joseph-arul-prasath</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/murugan</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/sonia</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/chandraprakash</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/gurukrishna</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/karthik-sandar</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/sivaraman</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/navaneethan</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/avinash</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/jagadeesh-kumar</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/renganathan</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/ilamaaran</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/loganathan</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/karthik-kumar</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/jayaprakash</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/thavamani</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/narmadha</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/doctors/navaneeth</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/services</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/about</loc></url>
   <url><loc>https://rrlifeorahospitals.com/facilities</loc></url>
   <url><loc>https://rrlifeorahospitals.com/gallery</loc></url>
   <url><loc>https://rrlifeorahospitals.com/contact</loc></url>
-  <url><loc>https://rrlifeorahospitals.com/book</loc></url>
   <url><loc>https://rrlifeorahospitals.com/samayanallur</loc></url>
   <url><loc>https://rrlifeorahospitals.com/vilangudi</loc></url>
   <url><loc>https://rrlifeorahospitals.com/hms-colony</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/book</loc></url>
   <url><loc>https://rrlifeorahospitals.com/privacy</loc></url>
+  <url><loc>https://rrlifeorahospitals.com/ta</loc><xhtml:link rel="alternate" hreflang="en-IN" href="https://rrlifeorahospitals.com/"/><xhtml:link rel="alternate" hreflang="ta-IN" href="https://rrlifeorahospitals.com/ta"/></url>
 </urlset>
