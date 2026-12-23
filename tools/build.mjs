@@ -3,7 +3,7 @@
 import { writeFileSync, mkdirSync, rmSync, existsSync, readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { site, branches, departments, services, doctors, facilities, gallery } from "./data.mjs";
-import { dept, troubles, alsoSee, journey, ta } from "./content.mjs";
+import { dept, moments, troubles, alsoSee, journey, ta } from "./content.mjs";
 
 const PREVIEW = process.env.PREVIEW || "";
 const PUB = new URL("../public/", import.meta.url);
@@ -129,6 +129,13 @@ const hero = ({ h1, lead, acts = "", form, fx, pre = "", cls = "" }) => `<sectio
 </section>`;
 const bookEnd = (h, p, q = "") => `<section class="ask" data-sky="dawn"><h2>${h}</h2><p class="lead">${p}</p><p class="acts">${bookBtn(q, "btn")}${callBtn(main, "btn line")}</p></section>`;
 
+// a department's moment: the form does what the real thing does while you scroll
+const moment = (d) => { const m = moments[d.id]; return `<section class="act" data-sky="night" data-act="${m.id}" aria-labelledby="act-h"><div class="act-pin">
+  <div class="act-txt"><h2 id="act-h">${m.h}</h2><ol class="act-say">${m.say.map((x, i) => `<li${i ? "" : ' class="on"'}>${x}</li>`).join("")}</ol>${m.press ? `<div class="act-do"><button type="button" class="btn line act-press">${m.press}</button>${m.bpm ? `<p class="bpm" aria-hidden="true"><b data-bpm>70</b> beats a minute</p>` : ""}</div>` : ""}</div>
+  ${stage(d.form, "", d.fx)}
+</div></section>`; };
+const river = [["heart", "beat", "First, we listen.", "cardiology", "Heart care"], ["brain", "", "Then we think it through.", "neurology", "Brain, spine and nerves"], ["bone", "", "We mend what's broken.", "orthopaedics", "Bones and joints"], ["baby", "", "We wait up with you.", "obstetrics", "Pregnancy and women's health"], ["hands", "flame", "And we put you back together, one calm step at a time.", "", ""]];
+
 /* ================ HOME ================ */
 page("", {
   title: "RR Lifeora Multispeciality Hospital, Madurai | Open 24 Hours", alt: true,
@@ -145,7 +152,9 @@ page("", {
 </section>
 
 <section class="say" data-sky="night"><div class="say-pin" data-form="scatter"><h2>When someone you love is unwell, everything scatters.</h2></div></section>
-<section class="say mend" data-sky="night"><div class="say-pin"><h2>We put it back together, one calm step at a time.</h2>${stage("heart", "", "beat")}</div></section>
+<section class="river" data-sky="night" aria-label="Through the body"><div class="river-pin">
+  ${river.map(([form, fx, h, id, l]) => `<div class="bend">${stage(form, "", fx)}<div class="bend-say"><h2>${h}</h2>${id ? `<p><a class="txt" href="${u(`departments/${id}`)}">${l}</a></p>` : ""}</div></div>`).join("\n  ")}
+</div></section>
 
 <section class="ails" data-sky="night" aria-labelledby="ails-h">
   <div class="ails-view">${stage("pulse", "", "sweep")}</div>
@@ -191,6 +200,7 @@ depts.forEach((d, i) => {
     desc: `${d.name} at RR Lifeora, Madurai. ${isER ? "Open day and night at Samayanallur" : d.see.slice(0, d.see[0].length + d.see[1].length < 62 ? 2 : 1).join(", ").replace(/:/g, ",")}. Call ${main.phoneShow}.`,
     ld: [branchLd(main), crumbsLd([["Departments", "departments"], [d.name, path]]), { "@type": "MedicalWebPage", url: `${site.domain}/${path}`, name: d.title, specialty: `https://schema.org/${SPEC[d.id]}`, inLanguage: "en-IN", publisher: { "@id": HID }, about: { "@type": "MedicalSpecialty", name: d.name } }],
     body: () => `${hero({ pre: crumbs([["departments", "Departments"]]), h1: [d.name], lead: d.line, form: d.form, fx: d.fx, cls: "long", acts: isER ? callBtn() : bookBtn(q, "btn") + callBtn(main, "btn line") })}
+${moment(d)}
 <section class="wrap duo" data-sky="day">
   <div><h2>${isER ? "What we handle" : d.id === "laboratory" ? "What we test" : "Come to us for"}</h2><ul class="big">${d.see.map((s) => `<li>${s}</li>`).join("")}</ul></div>
   ${d.now.length ? `<aside class="alarm"><h2>${isER ? "Call this second" : "Don't wait for an appointment"}</h2><ul>${d.now.map((s) => `<li>${s}</li>`).join("")}</ul><p>Our emergency team at Samayanallur is there day and night.</p><p>${callBtn()}</p></aside>` : ""}

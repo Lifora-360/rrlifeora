@@ -36,10 +36,43 @@ const clock = () => {
 };
 clock(); setInterval(clock, 30000);
 
+/* ---- the pour: one stream of light runs through the body as you scroll ---- */
+const state = {};
+const river = $(".river");
+const roomy = !reduce && innerHeight >= 520;
+if (river && roomy) {
+  river.classList.add("live"); const steps = $$(".bend", river), boxes = steps.map((x) => $(".stage", x)), HOLD = .4;
+  boxes.forEach((b) => { b.dataset.part = b.dataset.form; b.removeAttribute("data-form"); });
+  onScroll.push(() => {
+    const r = river.getBoundingClientRect(), H = innerHeight;
+    if (r.top > H * .4 || r.bottom < H * .4) { state.flow = null; return; }
+    const x = Math.min(.9999, Math.max(0, -r.top / (r.height - H))) * (boxes.length - 1 + HOLD), i = Math.min(boxes.length - 1, Math.floor(x)), f = Math.min(1, Math.max(0, (x - i - HOLD) / (1 - HOLD)));
+    const j = Math.min(boxes.length - 1, i + 1); state.flow = { from: boxes[i], to: boxes[j], t: j === i ? 1 : f, i };
+    const now = f > .5 ? j : i; steps.forEach((s, k) => { s.classList.toggle("on", k === now && Math.abs(f - .5) > .2); });
+  });
+}
+
+/* ---- each department's moment: scroll tells the story, a press joins in ---- */
+const act = $(".act");
+if (act && roomy) {
+  act.classList.add("live"); const says = $$(".act-say li", act), box = $(".stage", act), btn = $(".act-press", act), bpm = $("[data-bpm]", act); let on = false, shown = 0;
+  onScroll.push(() => {
+    const r = act.getBoundingClientRect(), H = innerHeight; on = r.top < H * .55 && r.bottom > H * .45;
+    const go = Math.min(1, Math.max(0, (H * .1 - r.top) / (r.height - H))); state.act = on ? { box, id: +act.dataset.act, go, press: !!btn } : null; if (!on) state.press = false;
+    const n = go < .36 ? 0 : go < .72 ? 1 : 2; says.forEach((s, k) => s.classList.toggle("on", k === n));
+  });
+  const down = () => { if (on) { state.press = true; state.hit = (state.hit || 0) + 1; } }, up = () => { state.press = false; };
+  if (btn) {
+    act.addEventListener("pointerdown", (e) => { if (e.button === 0) down(); }); for (const k of ["pointerup", "pointercancel", "blur"]) addEventListener(k, up);
+    btn.addEventListener("keydown", (e) => { if ((e.key === " " || e.key === "Enter") && !e.repeat) down(); }); btn.addEventListener("keyup", up); btn.addEventListener("contextmenu", (e) => e.preventDefault());
+  }
+  if (bpm) setInterval(() => { if (on && state.bpm && state.bpm !== shown) bpm.textContent = shown = state.bpm; }, 250);
+}
+
 /* ---- the light ---- */
 const embedded = window.RR_FORMS; // offline preview carries its forms with it
 light($(".light"), {
-  reduce,
+  reduce, state,
   src: (n) => embedded ? import(`${embedded}${n}.js`).then((m) => Uint8Array.from(atob(m.default), (c) => c.charCodeAt(0)).buffer) : fetch(`${RR.forms}${n}.bin`).then((r) => { if (!r.ok) throw Error(n); return r.arrayBuffer(); }),
 }).catch(() => {});
 

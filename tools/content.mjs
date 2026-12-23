@@ -105,6 +105,22 @@ export const dept = {
 };
 
 // order of the list on the home page
+// Each department's moment. go: which story light.js tells with the form. press: a button that joins in.
+// The three lines follow the scroll. They are general health information and need a doctor's approval too.
+export const moments = {
+  "general-medicine": { id: 11, h: "Watch sugar settle", say: ["After a meal, the sugar in your blood rises. That is normal.", "In diabetes it climbs higher and stays up for longer.", "Food, walking, medicine and regular checks bring it back to steady."] },
+  orthopaedics: { id: 2, h: "Watch a bone knit", say: ["One bad step, and it gives way.", "Lined up and held still, bone starts to build a bridge across the gap.", "Give it time and the right care, and it carries you again."] },
+  surgery: { id: 3, h: "Watch a wound close", say: ["Every operation ends the same way, with someone closing up carefully.", "Stitch by stitch, the edges are brought together.", "Then your body does the rest, and we check that it does."] },
+  obstetrics: { id: 4, h: "Watch nine months pass", say: ["At first, smaller than a grain of rice.", "Week after week, fingers, a heartbeat, a kick.", "Around forty weeks, ready to meet you."] },
+  paediatrics: { id: 5, h: "Someone wants to say hello", say: ["Hospitals can feel big when you are small.", "So we say hello first.", "The check-up can wait until you're ready."], press: "Tickle the bear" },
+  cardiology: { id: 1, h: "Feel it work", say: ["At rest, an adult heart usually beats 60 to 100 times a minute.", "Climb the stairs and it speeds up to feed your muscles.", "Then it should settle again. If yours doesn't, let us look."], press: "Hold to climb the stairs", bpm: true },
+  neurology: { id: 6, h: "Send a thought", say: ["Everything you feel and do is a signal crossing this.", "It passes from cell to cell faster than you can notice.", "When a signal goes missing, we work out where it stopped."], press: "Touch to send a signal" },
+  nephrology: { id: 7, h: "Follow the blood", say: ["Blood flows in, all day and all night.", "The kidneys take out waste and extra water, which leave as urine.", "Clean blood goes back to the rest of you."] },
+  gastro: { id: 8, h: "Follow a mouthful", say: ["Down it goes, in a few seconds.", "The stomach squeezes in slow waves and breaks it down.", "Pain, burning or bloating often means one of these steps needs a closer look."] },
+  emergency: { id: 9, h: "From panic to steady", say: ["When you call, everything feels out of control.", "We start with breathing, heartbeat and blood pressure.", "Then we stay, watching every beat."] },
+  laboratory: { id: 10, h: "What one small tube can tell", say: ["It begins with a few drops.", "We test it for the things your doctor asked about.", "Then your doctor explains what the numbers mean for you."] },
+};
+
 export const troubles = ["emergency", "cardiology", "paediatrics", "general-medicine", "orthopaedics", "obstetrics", "neurology", "gastro", "nephrology", "surgery"];
 
 // specialists whose field has no department of its own yet
