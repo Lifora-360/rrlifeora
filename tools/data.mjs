@@ -103,7 +103,7 @@ export const doctors = [
     bio: "Consultant nephrologist in Madurai with more than 18 years of kidney care. He treats complex kidney conditions, manages dialysis and prepares patients for transplant." },
   { id: "sethukannan", name: "Dr. Sethukannan", deg: "MBBS, MH", role: "Laparoscopic Surgeon", group: "Surgery", service: "Laparoscopic Surgery", formName: "Dr Sethu Kannan R" },
   { id: "gowtham-pandian", name: "Dr. Gowtham Pandian", deg: "MBBS, MS", role: "General Surgeon", group: "Surgery", service: "General Surgery", formName: "Dr. GOWTHAM PANDIAN" },
-  { id: "joseph-arul-prasath", name: "Dr. Joseph Arul Prasath", deg: "MBBS, MD, FIPM, FICC", role: "Anaesthesiology & Critical Care", group: "Critical care", service: "Anaesthesiology & Critical Care", formName: "Dr. Joseph Arun Prasath", noPhoto: true },
+  { id: "joseph-arul-prasath", name: "Dr. Joseph Arul Prasath", deg: "MBBS, MD, FIPM, FICC", role: "Anaesthesiology & Critical Care", group: "Critical care", service: "Anaesthesiology & Critical Care", formName: "Dr. Joseph Arun Prasath" },
   { id: "murugan", name: "Dr. Murugan", deg: "MBBS, MS", role: "ENT Surgeon", group: "Surgery", service: "ENT", formName: "Dr. N. Murugan" },
   { id: "sonia", name: "Dr. Sonia", deg: "MBBS, MS (OG)", role: "Obstetrics & Gynaecology Consultant", group: "Women & children", service: "Obstetrics & Gynecology", formName: "Dr. Sonia" },
   { id: "chandraprakash", name: "Dr. Chandraprakash", deg: "MBBS, MS", role: "General Surgeon", group: "Surgery", service: "General Surgery", formName: "Dr. B. Chandraprakaash" },
