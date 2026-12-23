@@ -93,8 +93,24 @@ main, .foot { position: relative; z-index: 1; }
 /* scatter and mend */
 .say { height: 190svh; } .say-pin { position: sticky; top: 0; height: 100svh; display: grid; place-items: center; padding: 0 var(--gut); }
 .say h2 { font-size: clamp(2.7rem, 1.2rem + 6.4vw, 8rem); max-width: 10.5em; text-align: center; }
-.mend .say-pin { grid-template-columns: 1fr 1fr; } .mend h2 { text-align: left; grid-column: 1 / -1; grid-row: 1; justify-self: start; max-width: 6.4em; position: relative; z-index: 1; } .mend .stage { grid-column: 2; grid-row: 1; width: min(46vw, 82svh); justify-self: end; }
-@media (max-width: 760px) { .say { height: 150svh; } .mend .say-pin { grid-template-columns: 1fr; align-content: center; gap: 1.4rem; } .mend .stage { grid-column: 1; width: min(92vw, 48svh); justify-self: center; } .mend h2 { grid-row: 2; justify-self: start; } }
+@media (max-width: 760px) { .say { height: 135svh; } }
+
+/* the pour: one stream of light through the body */
+.bend { min-height: 90svh; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4vw; padding: 0 var(--gut); } .bend .stage { width: min(100%, 78svh); margin-inline: auto; } .bend:nth-child(odd) .stage { order: 2; }
+.bend h2 { font-size: clamp(2.9rem, 1.2rem + 5.9vw, 7.6rem); max-width: 7em; } .bend:last-child h2 { font-size: clamp(2.6rem, 1.2rem + 4.6vw, 6rem); max-width: 8em; } .bend-say { display: grid; gap: 1.1rem; justify-items: start; } .bend .txt { font-size: var(--lead); }
+.river.live { height: 640svh; } .live .river-pin { position: sticky; top: 0; height: 100svh; overflow: clip; } .live .bend { position: absolute; inset: 0; min-height: 0; }
+.live .bend-say { opacity: 0; visibility: hidden; translate: 0 26px; transition: opacity .35s, translate .7s var(--ease), visibility 0s .35s; } .live .bend.on .bend-say { opacity: 1; visibility: visible; translate: 0 0; transition-delay: 0s; }
+@media (max-width: 760px) {
+  .river.live { height: 520svh; } .bend, .live .bend { grid-template-columns: 1fr; grid-template-rows: 54svh auto; align-items: start; align-content: start; gap: 0; padding-top: 8svh; } .bend:nth-child(n) .stage { order: 0; align-self: center; width: min(86vw, 46svh); }
+  .bend:nth-child(odd) .stage { margin-right: 0; } .bend:nth-child(even) .stage { margin-left: 0; } .bend:last-child .stage { margin-inline: auto; } .bend h2, .bend:last-child h2 { font-size: clamp(2.5rem, 11.4vw, 4rem); }
+}
+
+/* a department's moment */
+.act-pin { min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; padding: 0 var(--gut); } .act .stage { justify-self: end; width: min(48vw, 78svh); }
+.act-txt { display: grid; gap: clamp(1.4rem, 4vh, 2.6rem); justify-items: start; } .act h2 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.2rem); color: var(--hot); } .act-say { display: grid; gap: 1rem; } .act-say li { font-size: clamp(1.9rem, 1.1rem + 2.7vw, 4.1rem); font-stretch: 80%; font-weight: 520; line-height: 1.04; letter-spacing: -.016em; max-width: 12.5em; text-wrap: balance; }
+.act.live { height: 330svh; } .live .act-pin { position: sticky; top: 0; height: 100svh; min-height: 0; overflow: clip; } .live .act-say li { grid-area: 1 / 1; opacity: 0; translate: 0 22px; transition: opacity .35s, translate .7s var(--ease); } .live .act-say li.on { opacity: 1; translate: 0 0; transition-delay: .18s; }
+.act-do { display: flex; flex-wrap: wrap; gap: .8rem 1.6rem; align-items: center; } .act:not(.live) .act-do { display: none; } .act-press { touch-action: manipulation; -webkit-touch-callout: none; } .act.live { user-select: none; -webkit-user-select: none; } .act-press:active { background: var(--hot); color: var(--on-hot); } .bpm { font-variant-numeric: tabular-nums; color: var(--soft); } .bpm b { font-size: 2.2rem; font-stretch: 82%; font-weight: 600; color: var(--ink); }
+@media (max-width: 760px) { .act.live { height: 290svh; } .act-pin, .live .act-pin { grid-template-columns: 1fr; grid-template-rows: 50svh auto; align-items: start; padding-top: 8svh; } .act .stage { grid-row: 1; justify-self: center; align-self: center; width: min(88vw, 44svh); } .act-txt { gap: 1rem; } }
 
 /* what's troubling you */
 .ails { display: grid; grid-template-columns: 1.25fr 1fr; gap: 0 4vw; padding: 12vh var(--gut) 18vh; }
@@ -105,7 +121,7 @@ main, .foot { position: relative; z-index: 1; }
 .ails li span { color: var(--soft); } .ails li a.on { opacity: 1; } .ails li a.on b { color: var(--hot); font-stretch: 88%; } .ails-more { margin-top: 2rem; }
 :lang(ta) .ails li b { font-size: clamp(1.5rem, 1rem + 1.6vw, 2.5rem); line-height: 1.25; }
 html:not(.js) .ails li a { opacity: 1; }
-@media (max-width: 760px) { .ails { display: block; padding-block: 6vh 5vh; } .ails-view { position: sticky; top: 0; height: 40svh; display: grid; place-items: center; z-index: 2; background: linear-gradient(var(--bg) 0 0) center/0 0 no-repeat; } .ails-view .stage { position: static; width: 32svh; margin-top: 4svh; } .ails li a { padding: .9rem 0; } .ails-list { padding-top: 1rem; -webkit-mask: none; } }
+@media (max-width: 760px) { .ails { display: block; padding-block: 0 5vh; } .ails-view { position: sticky; top: 0; height: 38svh; display: grid; place-items: center; z-index: 2; background: linear-gradient(var(--bg) 0 0) center/0 0 no-repeat; } .ails-view .stage { position: static; width: 32svh; margin-top: 4svh; } .ails li a { padding: .9rem 0; } .ails-list { padding-top: 1rem; -webkit-mask: none; } }
 
 /* sunrise and the line of doctors */
 .team { height: 300vh; } .team-head { padding: 0 var(--gut); display: flex; flex-wrap: wrap; gap: 1.4rem 3rem; justify-content: space-between; align-items: end; }
